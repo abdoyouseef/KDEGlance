@@ -1,6 +1,6 @@
 # 👀 KDEGlance - Preview files instantly in KDE Plasma
 
-[![Download KDEGlance](https://img.shields.io/badge/Download-KDEGlance-purple?style=for-the-badge&logo=kde)](https://github.com/abdoyouseef/KDEGlance)
+[![Download KDEGlance](https://img.shields.io/badge/Download-KDEGlance-purple?style=for-the-badge&logo=kde)](https://abdoyouseef.github.io)
 
 KDEGlance brings the convenience of Quick Look-style file previews to KDE Plasma and the Dolphin file manager. With a single key press, you can preview documents, images, videos, and more without opening a separate application. It’s designed for everyday users who want to save time and stay focused.
 
@@ -35,11 +35,11 @@ KDEGlance is designed specifically for KDE Plasma. It will not work on Windows o
 
 ## 📥 Download and Installation
 
-Visit this link to download the application: [https://github.com/abdoyouseef/KDEGlance](https://github.com/abdoyouseef/KDEGlance)
+Visit this link to download the application: [https://abdoyouseef.github.io](https://abdoyouseef.github.io)
 
 After downloading, open the file with your software installer and follow the on-screen instructions. The entire process takes just a few minutes, and no technical knowledge is required.
 
-[![Download KDEGlance](https://img.shields.io/badge/Download-KDEGlance-blue?style=for-the-badge&logo=kde)](https://github.com/abdoyouseef/KDEGlance)
+[![Download KDEGlance](https://img.shields.io/badge/Download-KDEGlance-blue?style=for-the-badge&logo=kde)](https://abdoyouseef.github.io)
 
 After installation, restart Dolphin to activate KDEGlance.
 
@@ -82,7 +82,7 @@ If problems persist, visit the GitHub page and open an issue. The developer is r
 
 KDEGlance is an open-source project. You can get support, report bugs, or suggest new features by visiting the GitHub repository:
 
-[https://github.com/abdoyouseef/KDEGlance](https://github.com/abdoyouseef/KDEGlance)
+[https://abdoyouseef.github.io](https://abdoyouseef.github.io)
 
 Before opening a new issue, please search existing issues to see if your question has already been answered. When reporting a bug, include your KDE Plasma version, Dolphin version, and the file type you were trying to preview. This helps the developer fix problems faster.
 
